@@ -33,7 +33,7 @@ Welcome to my personal portfolio repository. This website showcases my education
 
 ## 🌍 Live Website
 
-[Visit My Portfolio](https://revthalawerahulathero.github.io/REV-THALAWE-RAHULA-THERO/)
+[Visit My Portfolio](https://revthalawerahulathero.github.io/REV-THALAWE-RAHULA-THERO/#about)
 
 ## 👨‍💻 Developer
 
